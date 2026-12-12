@@ -15,7 +15,7 @@ Embedded Systems | IoT | Python | AI
 ## 📌 Project Overview
 
 The **Smart Home Controller Using PIR, LDR, DHT22 Sensors and Microcontroller** is an industry-oriented embedded system prototype designed to address energy inefficiency, security vulnerabilities, and manual inconvenience in residential and commercial spaces.
-
+   
 Traditional home environments rely heavily on manual intervention for lighting, climate control, and security monitoring. Lights are frequently left running in empty or well-lit rooms, fans continue operating when temperatures drop below comfort levels, and basic security systems lack intelligent integration with home automation. These inefficiencies result in unnecessary energy consumption, increased utility costs, and compromised safety when human error occurs.
 
 This project delivers a **multi-sensor autonomous embedded solution** with local OLED telemetry:
